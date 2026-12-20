@@ -1,6 +1,8 @@
 # Registro y Control de Botones, Enlaces y Estados (Congreso SETAC 2026)
 
-Este documento es la **fuente única de verdad** para consultar rápidamente qué botones y secciones están actualmente visibles en producción (`index.html`), cuáles están en modo borrador (`preview.html` / `preview_avisos.html`) y cuáles están ocultos o esperando datos (links de Forms, montos, etc.).
+Este documento es la **fuente única de verdad** para consultar qué botones y secciones están actualmente visibles en producción (`index.html`).
+
+**Estado del portal:** 🏁 **MODO CIERRE Y ARCHIVO OFICIAL** (actualizado el 20/12/2026; foto previa del modo evento etiquetada en Git como `foto-modo-congreso-en-vivo` y respaldada en `backups_produccion/index_backup_pre_cierre_20261220.html`).
 
 ---
 
@@ -8,70 +10,53 @@ Este documento es la **fuente única de verdad** para consultar rápidamente qu�
 
 | Estado | Significado | Cantidad |
 | :--- | :--- | :---: |
-| 🟢 **VISIBLE (PROD)** | Activo y visible para todos los asistentes en `index.html`. | 12 |
-| 🟡 **MODO PREVIEW** | En prueba en `preview.html` / `preview_avisos.html`, no visible aún en producción. | 0 |
-| 🔒 **OCULTO / PENDIENTE** | Maquetado en el código (`style="display: none;"`), actividad cerrada o pendiente. | 1 |
+| 🟢 **VISIBLE (PROD)** | Activo y visible en `index.html`. | 10 botones + banner de cierre |
+| ⏳ **PENDIENTE POST-CIERRE** | Reemplazar `docs/Libro_Resumenes_SETAC_2026_Final.pdf` cuando salga el número de ISBN (y agregar `?v=` en `index.html`). | 1 |
 
 ---
 
 ## 📋 2. Tabla Maestra de Enlaces y Botones
 
-### A. Cabecera y Accesos Directos
-| Bloque / Elemento | ID en Código | Estado | Destino / Enlace | Notas / Acción pendiente |
+### A. Cabecera y Mensaje de Cierre
+| Bloque / Elemento | ID en Código | Estado | Destino / Enlace | Notas |
 | :--- | :--- | :---: | :--- | :--- |
 | **Sede Karakachoff** | `meta-venue-link` | 🟢 Visible | Google Maps (Karakachoff UNLP) | Operativo. |
-| **Alerta en Vivo** | `liveAlert` | 🟢 Visible | Banner de texto superior | Publicado: Acreditaciones, Pósters (toda la jornada) y Mesas Redondas/Orales. |
-| **Tarjeta WiFi** | `copyWifiBtn` | 🟢 Visible | Red `Centro-Convenciones` / Clave `ConvencionesUNLP` | Botón interactivo de 1 clic para copiar clave. |
+| **Banner de Agradecimiento** | `liveAlert` | 🟢 Visible | Banner institucional celeste | Mensaje de agradecimiento del Comité Organizador. |
 
 ---
 
-### B. Navegación Principal
-| Bloque / Elemento | ID / Archivo | Estado | Destino / Enlace | Notas / Acción pendiente |
+### B. Accesos Principales (Cierre del Congreso)
+| Bloque / Elemento | ID / Archivo | Estado | Destino / Enlace | Notas |
 | :--- | :--- | :---: | :--- | :--- |
-| **Cronograma y Primera Vista** | `cronograma_general.html` | 🟢 Visible | `cronograma_general.html` | Vista rápida de tablas y cronograma general. |
-| **Buscador y Programa Interactivo** | `programa.html` | 🟢 Visible | `programa.html` | Filtros por día, autor, sala, horarios específicos. |
+| **🏅 Certificados del Congreso** | `btnCertificados` | 🟢 Visible (Destacado) | [Google Drive Certificados](https://drive.google.com/drive/folders/1W1m6B75aHpd02tYcWdbizam_hGCUvjy9?usp=sharing) | Botón principal (`btn-primary-highlight`). Acceso público habilitado. |
+| **📖 Libro de Resúmenes (PDF)** | `btnLibroResumenes` | 🟢 Visible | `docs/Libro_Resumenes_SETAC_2026_Final.pdf` | Actualizar con versión definitiva con ISBN cuando esté disponible. |
+| **📂 Fotos del Congreso** | `btnFotosCongreso` | 🟢 Visible | [Google Drive Fotos](https://drive.google.com/drive/folders/1R2fzSYVZuTL24_2_kIXYKwE_MeXzcJDt?usp=sharing) | Galería colaborativa del congreso. |
 
 ---
 
-### C. Información del Congreso
-| Bloque / Elemento | ID / Archivo | Estado | Destino / Enlace | Notas / Acción pendiente |
+### C. Programa y Archivo del Congreso
+| Bloque / Elemento | ID / Archivo | Estado | Destino / Enlace | Notas |
 | :--- | :--- | :---: | :--- | :--- |
-| **Sitio Web Oficial** | — | 🟢 Visible | `https://setacargentina.setac.org/congreso2026` | Web institucional SETAC. |
-| **Programa Completo (PDF)** | — | 🟢 Visible | `docs/Programa_Final_Ordenado.pdf` | Descarga de PDF oficial ordenado. |
-| **Libro de Resúmenes (PDF)** | — | 🟢 Visible | `docs/Libro_Resumenes_SETAC_2026_Final.pdf` | Descarga de compendio de resúmenes. |
-| **📝 Registro e Inscripción** | `btnRegistroInscripcion` | 🟢 Visible | Móvil: `registro.html`<br>Desktop: Web oficial (`/inscripciones`) | Operativo: Aranceles, CBU/Alias Fundación Exactas y Formulario Google. |
-| **Mail Oficial de Secretaría** | `secretariaEmailCard` | 🟢 Visible | `mailto:setaclaplata2026@gmail.com` | Correo de contacto y coordinación. |
+| **🔍 Buscador y Programa Interactivo** | `programa.html` | 🟢 Visible | `programa.html?v=20261028_v9` | Consulta histórica por día, sala, autor o título. |
+| **🗓️ Cronograma y Primera Vista** | `cronograma_general.html` | 🟢 Visible | `cronograma_general.html?v=20261027_v8` | Cuadrícula general en tabla. |
+| **📄 Programa Completo (PDF)** | — | 🟢 Visible | `docs/Programa_Final_Ordenado.pdf?v=20261029_v10` | Descarga del programa oficial completo. |
 
 ---
 
-### D. Actividades Sociales
-| Bloque / Elemento | ID en Código | Estado | Destino Actual | Notas y Estado de Preparación |
-| :--- | :--- | :---: | :--- | :--- |
-| **📸 Foto del Congreso (Jueves 29)** | `fotoCongreso` | 🟢 Visible | [Google Maps (Rectorado UNLP)](https://maps.google.com/?q=Rectorado+UNLP+La+Plata) | **Horario**: Jueves 17:30 hs (después de la Conferencia Plenaria).<br>**Lugar**: Escalinatas de Rectorado UNLP.<br>**Badge**: Sin badge destacado (estándar). |
-| **🍺 Pincha Debate (Miércoles 28)** | `actividadSocial2` | 🔒 **OCULTO (CERRADA)** | `actividad_social_2.html` | **Estado**: Actividad finalizada.<br>**Visualización**: Ocultado con `style="display: none;"`. |
-| **🍽️ Cena de Camaradería (Jueves 29)** | `actividadSocialCena` | 🟢 **VISIBLE (PROD)** | `cena.html` | **Estado**: Inscripción cerrada. Publicado en producción sin badge destacado. En `cena.html` conserva info de punto de encuentro (Bukowski Bar), mapa y flyer, y oculta CBU/Alias, link PayPal, QR PayPal y link de Google Forms. |
-
----
-
-### E. Actividades SETAC Argentina
+### D. Contacto y Comunidad
 | Bloque / Elemento | ID en Código | Estado | Destino Actual | Notas |
 | :--- | :--- | :---: | :--- | :--- |
-| **🎓 Asamblea de Estudiantes** | `asambleaEstudiantes` | 🟢 Visible | Grupo WhatsApp / Convocatoria | Miércoles 28 Oct • 19:00 hs • Sala 4. |
-| **🏛️ Asamblea General SETAC ARG** | `asambleaSetac` | 🟢 Visible | Web oficial institucional | Jueves 29 Oct • 19:00 hs • Sala 4.<br>**Badge**: Sin badge destacado (estándar). |
-
----
-
-### F. Tu Opinión Nos Interesa *(Nuevo Bloque)*
-| Bloque / Elemento | ID en Código | Estado | Destino Actual | Notas y Próxima Acción |
-| :--- | :--- | :---: | :--- | :--- |
-| **📋 Encuesta DE&I (Diversidad, Equidad e Inclusión)** | `encuestaDEI` | 🟢 **VISIBLE** | [Google Forms](https://forms.gle/uWp6z9FiVvN1q83h9) | Formulario activo para el conversatorio del Jueves 29. |
-| **💬 ¿Nos ayudás con SETAC Argentina?** | `encuestaAyudaSetac` | 🟢 **VISIBLE** | [Google Forms](https://forms.gle/WxMeWgRoLFZAnASr5) | Formulario de feedback y fortalecimiento de la comunidad. Totalmente operativo en producción. |
-
----
-
-### G. Comunidad y Redes Sociales
-| Bloque / Elemento | ID en Código | Estado | Destino Actual | Notas |
-| :--- | :--- | :---: | :--- | :--- |
+| **✉️ Mail Oficial del Congreso** | `secretariaEmailCard` | 🟢 Visible | `mailto:setaclaplata2026@gmail.com` | Consultas y correcciones de certificados. |
+| **🌐 Sitio Web Oficial** | — | 🟢 Visible | `https://setacargentina.setac.org/congreso2026` | Información institucional SETAC. |
+| **📸 Instagram Oficial** | — | 🟢 Visible | `https://instagram.com/setacarg` | Fotos, recuerdos y novedades. |
 | **💬 WhatsApp Estudiantes** | — | 🟢 Visible | Grupo de WhatsApp oficial | Comunidad estudiantil. |
-| **📸 Instagram Oficial** | — | 🟢 Visible | `https://instagram.com/setacarg` | Novedades y fotos del evento. |
-| **📂 Fotos del Congreso** | — | 🟢 Visible | Google Drive colaborativo | Carpeta abierta para compartir fotos. |
+
+---
+
+### E. Elementos Retirados al Pasar a Modo Cierre (20/12/2026)
+* Avisos en vivo de acreditaciones/pósters/salas (reemplazados por banner de cierre).
+* Tarjeta WiFi (`Centro-Convenciones`).
+* Registro e Inscripción (`registro.html`).
+* Actividades Sociales: Foto del Congreso (Maps Rectorado), Pincha Debate y Cena de Camaradería (`cena.html`).
+* Actividades SETAC Argentina: Asamblea de Estudiantes y Asamblea General SETAC ARG.
+* Encuestas: Encuesta DE&I y ¿Nos ayudás con SETAC Argentina?
