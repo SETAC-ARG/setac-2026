@@ -2,7 +2,7 @@
 
 Este documento es la **fuente única de verdad** para consultar qué botones y secciones están actualmente visibles en producción (`index.html`).
 
-**Estado del portal:** 🏁 **MODO CIERRE Y ARCHIVO OFICIAL** (actualizado el 20/12/2026; foto previa del modo evento etiquetada en Git como `foto-modo-congreso-en-vivo` y respaldada en `backups_produccion/index_backup_pre_cierre_20261220.html`).
+**Estado del portal:** 🏁 **MODO CIERRE Y ARCHIVO OFICIAL — COMPLETO** (actualizado el 30/12/2026 con Libro de Resúmenes definitivo con ISBN `978-631-92264-0-9`; foto previa del modo evento etiquetada en Git como `foto-modo-congreso-en-vivo` y respaldada en `backups_produccion/index_backup_pre_cierre_20261220.html`).
 
 ---
 
@@ -11,7 +11,7 @@ Este documento es la **fuente única de verdad** para consultar qué botones y s
 | Estado | Significado | Cantidad |
 | :--- | :--- | :---: |
 | 🟢 **VISIBLE (PROD)** | Activo y visible en `index.html`. | 10 botones + banner de cierre |
-| ⏳ **PENDIENTE POST-CIERRE** | Reemplazar `docs/Libro_Resumenes_SETAC_2026_Final.pdf` cuando salga el número de ISBN (y agregar `?v=` en `index.html`). | 1 |
+| ✅ **CIERRE COMPLETO** | Certificados públicos + Libro de Resúmenes definitivo con ISBN `978-631-92264-0-9`. | Sin pendientes |
 
 ---
 
@@ -29,7 +29,7 @@ Este documento es la **fuente única de verdad** para consultar qué botones y s
 | Bloque / Elemento | ID / Archivo | Estado | Destino / Enlace | Notas |
 | :--- | :--- | :---: | :--- | :--- |
 | **🏅 Certificados del Congreso** | `btnCertificados` | 🟢 Visible (Destacado) | [Google Drive Certificados](https://drive.google.com/drive/folders/1W1m6B75aHpd02tYcWdbizam_hGCUvjy9?usp=sharing) | Botón principal (`btn-primary-highlight`). Acceso público habilitado. |
-| **📖 Libro de Resúmenes (PDF)** | `btnLibroResumenes` | 🟢 Visible | `docs/Libro_Resumenes_SETAC_2026_Final.pdf` | Actualizar con versión definitiva con ISBN cuando esté disponible. |
+| **📖 Libro de Resúmenes (PDF)** | `btnLibroResumenes` | 🟢 Visible | `docs/Libro_Resumenes_SETAC_2026_Final.pdf?v=20261230_isbn` | Versión definitiva con ISBN `978-631-92264-0-9` (publicada el 30/12/2026). |
 | **📂 Fotos del Congreso** | `btnFotosCongreso` | 🟢 Visible | [Google Drive Fotos](https://drive.google.com/drive/folders/1R2fzSYVZuTL24_2_kIXYKwE_MeXzcJDt?usp=sharing) | Galería colaborativa del congreso. |
 
 ---
